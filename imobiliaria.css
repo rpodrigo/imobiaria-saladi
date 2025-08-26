@@ -1,4 +1,4 @@
-header {
+.header-01 {
     background-color: #36cecc;
     display: flex;
     justify-content: center;
@@ -20,8 +20,8 @@ h1 {
     font-size: 40px;
   }
   
-  .imobiliaria-busca-criatividade-01 {
-  background-color: hsl(180, 64%, 13%);
+  . {
+  background-color: black;
   padding: 20px;
   display: flex;
   justify-content: center;
@@ -30,5 +30,31 @@ h1 {
   
 }
 
+.seção-03 {
+    background-color:black;
+    padding: 20px;
+    /* respiro interno da sessão */
+    display: flex;
+    /* deixando os itens lado a lado  */
+    justify-content: center;
+    /* justificando /organizando os itens horizontal  */
+    align-items: center;
+    /* alinhamento vertical  */
+    gap: 25px;
+  }
+
+  .img-Futebol-americano-01 {
+    width: 350px;
+    /* largura da imagem */
+  
+  }
+  
+  .paragrafo-section1 {
+    color: hsl(0, 0%, 100%);
+    /* cor da letra */
+    font-size: 40px;
+    /* tamanho da letra  */
+  
+  }
   
 
