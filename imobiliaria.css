@@ -1,21 +1,61 @@
-header {
-  background-color: #ceb736;
+
+header
+ imobilaria.cultura. {
+  background-color: #c2651a;
   display: flex;
   justify-content: center;
   align-items: center;
   width: 100px;
 
 }
+.section-01{
+width: 150px;
+}
 
 
-.imobiliaria-busca-criatividade-01 {
-  background-color: hsl(180, 64%, 13%);
-  padding: 20px;
+h1 {
+  color: blue;
+  font-size: 40px;
+}
+
+
+.img-header {
+  width: 150px;
+}
+
+h1 {
+  color: rgb(25, 189, 25);
+  font-size: 40px;
+}
+
+.section-01{
+  background-color: #c2651a;
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 25px;
-  ;
+  width: 100px;
 
+  }
+.section-02{
+width: 150px;
+}
+
+
+h1 {
+  color: blue;
+  font-size: 40px;
+}
+
+
+.img-header {
+  width: 150px;
+}
+
+h1 {
+  color: rgb(25, 189, 25);
+  font-size: 40px;
+  
 
 }
+
+.
