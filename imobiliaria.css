@@ -1,4 +1,4 @@
-.imobilaria {
+.imobiliaria {
   background-color: #c2651a;
   color: white;
   padding: 20px;
@@ -11,9 +11,10 @@
   padding: 150px;
   display: flex;
   justify-content: center;
-  align-items:center ;
+  align-items: center;
   background-color: aquamarine;
-  font-size: 40px; color: white;
+  font-size: 40px;
+  color: white;
   gap: 30px;
 }
 
@@ -28,72 +29,57 @@ h1 {
   width: 150px;
 }
 
-h1 {
-  color: rgb(25, 189, 25);
-  font-size: 20px;
-}
-
 .section-02 {
   background-color: #c2651a;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 40px; color: white;
+  font-size: 40px;
+  color: white;
   padding: 150px;
   gap: 30px;
 }
 
-  
-  
-  
-  h1 {
-    color: blue;
-    font-size: 40px;
-  }
-  
-  
-  .img-imobiliaria {
-    width: 150px;
-  }
-  
-  h1 {
-    color: rgb(25, 55, 189);
-    font-size: 50px;
-
-}
-
 .section-03 {
   padding: 150px;
-  background-color: aquamarine;
+  background-image: url(imagem/make-a-phone-call-5190643_640.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
 }
-
-
-
-h1 {
-  color: blue;
-  font-size: 40px;
-}
-
 
 .img-header {
   width: 150px;
-}
-
-h1 {
-  color: rgb(25, 189, 25);
-  font-size: 50px;
-
-  
-
 }
 
 .youtube-videio {
   background-color: blanchedalmond;
   display: flex;
   justify-content: center;
-  color: blue;
+  padding: 30px;
+}
+
+.footer-01 {
+  background-color: hsl(337, 87%, 24%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
   font-size: 40px;
-  gap: 25px;
+  color: white;
+  padding: 5px;
+  gap: 30px;
+
+}
+.footer-01 p {
+  font-size: 15px;
+}
+
+.footer-01 h2 {
+  font-size: 25px;
+}
+
+.img-traquilidade {
+  width: 300px;
 }
 
 .section-04 {
@@ -106,15 +92,35 @@ h1 {
 }
 
 .div-section {
-  width: 300px;
-  height: 350px;
+  width: 300px; 
+  height: 350px; 
+  padding: 10px;
   background-color: rgba(39, 22, 97, 0.678);
-  text-align: center;
-  /*alinhar text*/
-  padding: 15px;
-  /*espaçamento interno*/
-  color: rgb(255, 255, 255);
-  /**/
+  text-align: center; /*alinhar text/
+  padding: 15px; /*espaçamento externo*/
+  color: rgb(255, 255, 255); 
+  box-shadow: 10px 10px 20px #575757; /*sombra de caixa, usamos e valores para montar a sombra ideal (*10px a sombra horizontal * (*10px = sombra vertigal)*20px = desfoque da sobra*)*/
+  
+}
+
+.div-section h2 {
+  color: yellow;
+}
+
+.div-section button{
+ color: #c2651a;
+}
+
+.div-section button:hover{
+  color:bisque;
+ 
+}
+
+.div-section:hover {
+  padding: 20px;
+  transition:0.8s;
+  color: beige;
+  background-color: #0000ff;
 }
 
 .div-section h2 {
@@ -138,3 +144,4 @@ h1 {
   width: 150px;
   margin-top: 30px;
 }
+
